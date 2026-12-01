@@ -112,6 +112,7 @@ export const projects: Project[] = [
       { label: "Website", href: "https://postloom-app.vercel.app/" },
       { label: "Video tour", href: "https://postloom-app.vercel.app/tour" },
       { label: "GitHub", href: "https://github.com/mdhabibi/postloom" },
+      { label: "PyPI", href: "https://pypi.org/project/postloom/" },
     ],
   },
   {
