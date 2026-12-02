@@ -21,7 +21,7 @@ export default function Home() {
             </div>
             <div>
               <div className="mono reveal">{profile.role} · {profile.location}</div>
-              <h1 className="reveal d1">Retrieval, recommendation &amp; agents that <em>explain themselves.</em></h1>
+              <h1 className="reveal d1">Knowledge graphs, retrieval &amp; agents that <em>explain themselves.</em></h1>
               <p className="lead reveal d2">{profile.intro}</p>
               <div className="cta reveal d3">
                 <a className="btn primary" href="#work">View selected work →</a>

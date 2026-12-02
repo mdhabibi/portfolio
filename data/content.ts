@@ -7,9 +7,9 @@ export const profile = {
   location: "Hamburg, Germany",
   email: "habibi.physics@gmail.com",
   tagline:
-    "I build retrieval, recommendation and agent systems that run in production — and can explain themselves.",
+    "I build knowledge graphs, retrieval and agent systems that run in production and can explain themselves.",
   intro:
-    "Senior AI & Data Scientist at DealCircle, where I lead the recommendation, hybrid-search and multi-agent enrichment systems behind an M&A deal-sourcing platform. Before industry I earned a Ph.D. in computational physics, co-authored the open-source TelescopeML package with NASA Ames, and specialised in explainable AI.",
+    "Senior AI & Data Scientist at DealCircle, where I lead the recommendation, hybrid-search, GraphRAG and multi-agent enrichment systems behind an M&A deal-sourcing platform, built on a Neo4j knowledge graph. I'm the author of a book on knowledge graphs and ontologies (RDF, OWL, SPARQL, SHACL and property graphs). Before industry I earned a Ph.D. in computational physics, co-authored the open-source TelescopeML package with NASA Ames, and specialised in explainable AI.",
   links: {
     GitHub: "https://github.com/mdhabibi",
     LinkedIn: "https://www.linkedin.com/in/mahdi-habibi/",
