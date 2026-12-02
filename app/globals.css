@@ -146,3 +146,9 @@ footer .wrap { display: flex; justify-content: space-between; }
 .btn.libtn { background: #0A66C2; border-color: #0A66C2; color: #fff; border-radius: 999px; }
 .nl-logo { width: 96px; height: 96px; border-radius: 14px; border: 1px solid var(--line); }
 .newsletter h3 { font-size: 28px; }
+
+.why-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: start; }
+.why h2 { font-weight: 600; font-size: clamp(30px, 4vw, 44px); letter-spacing: -.035em; line-height: 1.1; margin-top: 10px; }
+.why p { font-size: 19px; line-height: 1.7; color: var(--muted); margin-bottom: 18px; }
+.why p:first-child { color: var(--text); }
+@media (max-width: 860px) { .why-grid { grid-template-columns: 1fr; gap: 24px; } }

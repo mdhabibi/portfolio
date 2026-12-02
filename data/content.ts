@@ -16,6 +16,11 @@ export const profile = {
     Scholar: "https://scholar.google.com/citations?hl=en&user=OCl6adIAAAAJ",
     Kaggle: "https://www.kaggle.com/mahdihabibi",
   } as Record<string, string>,
+  why: [
+    "Physics taught me to distrust a result I can't explain. In simulations, a quiet modelling assumption could shift a prediction by half, with nothing in the output to warn you.",
+    "I brought that habit to AI. The failures that matter most rarely crash. They return fluent, confident, wrong answers. So I build systems that show their evidence: explainable models, retrieval that cites its sources, knowledge graphs that know which facts are guesses.",
+    "I write about these failures every week in Silent Failures in AI, and I built postloom after losing a great question under one of my own articles.",
+  ],
   newsletter: {
     name: "Silent Failures in AI",
     blurb: "AI rarely crashes. It fails quietly. Weekly: a silent failure in ML, RAG, knowledge graphs or agents, and a tested fix.",

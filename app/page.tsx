@@ -38,6 +38,13 @@ export default function Home() {
         </div>
       </header>
 
+      <section className="block why">
+        <div className="wrap why-grid">
+          <div><div className="mono">Why I build this way</div><h2>The failures that matter rarely crash.</h2></div>
+          <div>{profile.why.map((t) => <p key={t}>{t}</p>)}</div>
+        </div>
+      </section>
+
       <section className="block">
         <div className="wrap">
           <div className="head"><div><div className="mono">What I do</div><h2>Four areas, one standard: production-grade.</h2></div></div>
