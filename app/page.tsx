@@ -113,7 +113,10 @@ export default function Home() {
               <h3>{profile.newsletter.name}</h3>
               <p>{profile.newsletter.blurb}</p>
             </div>
-            <a className="btn libtn" href={profile.newsletter.href} target="_blank" rel="noreferrer">Subscribe on LinkedIn ↗</a>
+            <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+              <a className="btn" href={profile.newsletter.site} target="_blank" rel="noreferrer">Read the archive ↗</a>
+              <a className="btn libtn" href={profile.newsletter.href} target="_blank" rel="noreferrer">Subscribe on LinkedIn ↗</a>
+            </div>
           </div>
           {liveWriting.length > 0 && (
             <div className="cards" style={{ marginTop: 16 }}>
@@ -147,6 +150,7 @@ export default function Home() {
             <a className="btn primary" href={`mailto:${profile.email}`}>{profile.email}</a>
             <a className="btn" href={profile.links.LinkedIn} target="_blank" rel="noreferrer">LinkedIn ↗</a>
             <a className="btn" href={profile.newsletter.href} target="_blank" rel="noreferrer">Subscribe to my newsletter ↗</a>
+            <a className="btn" href={profile.newsletter.site} target="_blank" rel="noreferrer">Newsletter site ↗</a>
           </div>
         </div>
       </section>

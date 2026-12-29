@@ -25,6 +25,7 @@ export const profile = {
     name: "Silent Failures in AI",
     blurb: "AI rarely crashes. It fails quietly. Weekly: a silent failure in ML, RAG, knowledge graphs or agents, and a tested fix.",
     href: "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7529523751579873280",
+    site: "https://silent-failures-site.vercel.app/",
   },
   stats: [
     { value: "10+", label: "years in data & ML" },
